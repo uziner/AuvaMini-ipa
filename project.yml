@@ -1,0 +1,25 @@
+name: AuvaMini
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  AuvaMini:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Auva Mini
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.muzana.auvamini
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
